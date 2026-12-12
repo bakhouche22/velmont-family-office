@@ -19,3 +19,38 @@
   .focus-grid, .contact-links { grid-template-columns: 1fr; }
   .focus-grid { gap: 34px; }
 }
+
+/* About, first conversation, and private enquiries */
+.about { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(0, 2fr); gap: 8%; background: #14120f; border-bottom: 1px solid var(--line); }
+.about-meta dl { margin: 30px 0 0; max-width: 240px; }
+.about-meta dl div { border-top: 1px solid var(--line); padding: 14px 0; }
+.about-meta dt { color: var(--muted); font-size: 12px; }
+.about-meta dd { margin: 6px 0 0; color: var(--gold); }
+.about-copy h2 { font-size: clamp(42px, 6vw, 88px); line-height: 1.06; margin: 0 0 28px; }
+.about-copy p { max-width: 60ch; color: var(--muted); line-height: 1.85; }
+.first-conversation { background: #14120f; border-top: 1px solid var(--line); }
+.conversation-steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; padding: 0; margin: 0; }
+.conversation-steps li { border-top: 1px solid var(--line); padding-top: 23px; }
+.conversation-steps li > span { color: var(--gold); font-size: 12px; }
+.conversation-steps h3 { font-size: clamp(25px, 3vw, 36px); margin: 14px 0; }
+.conversation-steps p { color: var(--muted); line-height: 1.75; }
+.enquiry-form { max-width: 780px; margin: 38px auto 0; padding: clamp(20px, 4vw, 42px); background: #14120f; border: 1px solid #65513a; text-align: left; scroll-margin-top: 24px; }
+.enquiry-form h3 { font-size: clamp(27px, 4vw, 38px); margin: 0 0 25px; }
+.enquiry-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.enquiry-form label { display: grid; gap: 8px; margin-bottom: 16px; color: #eee6d9; font-size: 14px; }
+.enquiry-form input:not([type="hidden"]), .enquiry-form textarea { width: 100%; min-width: 0; padding: 12px; border: 1px solid #77664e; border-radius: 0; background: #0e0d0b; color: #eee6d9; font: inherit; }
+.enquiry-form textarea { resize: vertical; }
+.enquiry-form :is(input,textarea):focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.enquiry-form #enquiry-note { color: var(--muted); font-size: 13px; line-height: 1.65; }
+.enquiry-form button { border: 0; cursor: pointer; margin-top: 19px; gap: 20px; font-family: inherit; }
+.thank-you { min-height: 100svh; display: grid; align-content: center; justify-items: center; }
+@media (max-width:720px) {
+  .about, .conversation-steps, .enquiry-fields { grid-template-columns: 1fr; }
+  .about { gap: 28px; }
+  .about-meta dl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 100%; margin-top: 16px; }
+  .conversation-steps { gap: 22px; }
+  .enquiry-fields { gap: 0; }
+  .hero-image { background-position: 66% center; }
+  .editorial-image { background-position: 52% center; }
+  .statement-image { background-position: 59% center; }
+}
